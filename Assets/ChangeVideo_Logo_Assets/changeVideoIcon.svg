@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9d7bff"/><stop offset="1" stop-color="#4b3fd6"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <!-- two arrows circling: "change" -->
+  <g fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round">
+    <path d="M115 215 A148 148 0 0 1 375 166"/>
+    <path d="M397 297 A148 148 0 0 1 137 346"/>
+  </g>
+  <path fill="#fff" d="M409 208 L337 190 L405 130 Z M103 304 L175 322 L107 382 Z"/>
+  <!-- play button: "video" -->
+  <path fill="#ffc93c" stroke="#ffc93c" stroke-width="24" stroke-linejoin="round" d="M217 190 L325 256 L217 322 Z"/>
+</svg>
